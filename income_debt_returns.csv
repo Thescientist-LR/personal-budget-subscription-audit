@@ -1,0 +1,13 @@
+date_time,category,account,amount,currency,tags,txn_date
+2025-11-25 00:00:00,Debt return / Borrowed money,acct_1,49.0,BYN,tag_5,2025-11-25
+2025-11-15 00:00:00,Debt return / Borrowed money,acct_2,17.0,BYN,tag_5,2025-11-15
+2025-10-20 00:00:00,Debt return / Borrowed money,acct_1,1345.0,BYN,tag_5,2025-10-20
+2025-10-05 00:00:00,Debt return / Borrowed money,acct_1,25.0,BYN,tag_5,2025-10-05
+2025-09-11 00:00:00,Debt return / Borrowed money,acct_1,223.0,BYN,tag_5,2025-09-11
+2025-08-10 00:00:00,Debt return / Borrowed money,acct_1,50.0,BYN,tag_5,2025-08-10
+2025-07-07 00:00:00,Debt return / Borrowed money,acct_2,8.0,BYN,tag_5,2025-07-07
+2025-06-19 00:00:00,Debt return / Borrowed money,acct_1,32.0,BYN,tag_5,2025-06-19
+2025-04-04 00:00:00,Debt return / Borrowed money,acct_1,243.0,BYN,tag_5,2025-04-04
+2025-03-21 00:00:00,Debt return / Borrowed money,acct_1,460.0,BYN,tag_5,2025-03-21
+2025-03-21 00:00:00,Debt return / Borrowed money,acct_3,3.0,BYN,tag_5,2025-03-21
+2025-03-05 00:00:00,Debt return / Borrowed money,acct_1,304.0,BYN,tag_5,2025-03-05

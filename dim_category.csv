@@ -1,0 +1,15 @@
+category,spend_class,transactions,total_byn,is_loan,is_other
+Bought for myself,Consumption,4,1273.0,0,0
+Cafe,Consumption,169,1424.0,0,0
+Clothes,Consumption,3,548.0,0,0
+Fines,Consumption,2,45.0,0,0
+Food,Consumption,142,1538.0,0,0
+Gifts,Consumption,41,1277.0,0,0
+Health,Consumption,22,804.0,0,0
+Job,Consumption,5,133.0,0,0
+Leisure,Consumption,30,945.0,0,0
+Loan given,Transfer / lending,11,2809.0,1,0
+Other,Unclassified,24,2699.0,0,1
+Public transport,Consumption,414,514.0,0,0
+Taxi,Consumption,62,770.0,0,0
+University,Consumption,9,81.0,0,0

@@ -1,0 +1,939 @@
+txn_id,date_time,category,account,amount,currency,tags,txn_date,spend_class,is_loan_return
+938,2025-01-07 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-01-07,Consumption,0
+937,2025-01-08 00:00:00,Taxi,acct_1,15.0,BYN,tag_1,2025-01-08,Consumption,0
+936,2025-01-09 00:00:00,Taxi,acct_1,14.0,BYN,tag_1,2025-01-09,Consumption,0
+934,2025-01-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-01-10,Consumption,0
+935,2025-01-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-01-10,Consumption,0
+933,2025-01-11 00:00:00,Food,acct_3,6.0,BYN,tag_1,2025-01-11,Consumption,0
+932,2025-01-12 00:00:00,Other,acct_3,70.0,BYN,tag_1,2025-01-12,Unclassified,0
+928,2025-01-13 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-01-13,Consumption,0
+929,2025-01-13 00:00:00,Food,acct_1,13.0,BYN,tag_1,2025-01-13,Consumption,0
+930,2025-01-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-01-13,Consumption,0
+931,2025-01-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-01-13,Consumption,0
+927,2025-01-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-14,Consumption,0
+921,2025-01-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-01-15,Consumption,0
+922,2025-01-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-01-15,Consumption,0
+923,2025-01-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-01-15,Consumption,0
+924,2025-01-15 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-01-15,Consumption,0
+925,2025-01-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-01-15,Consumption,0
+926,2025-01-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-15,Consumption,0
+919,2025-01-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-16,Consumption,0
+920,2025-01-16 00:00:00,Taxi,acct_3,10.0,BYN,tag_1,2025-01-16,Consumption,0
+917,2025-01-17 00:00:00,Taxi,acct_3,9.0,BYN,tag_1,2025-01-17,Consumption,0
+918,2025-01-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-17,Consumption,0
+913,2025-01-18 00:00:00,Gifts,acct_3,8.0,BYN,tag_1,2025-01-18,Consumption,0
+914,2025-01-18 00:00:00,Gifts,acct_1,170.0,BYN,tag_1,2025-01-18,Consumption,0
+915,2025-01-18 00:00:00,Other,acct_3,61.0,BYN,tag_1,2025-01-18,Unclassified,0
+916,2025-01-18 00:00:00,Food,acct_3,14.0,BYN,tag_1,2025-01-18,Consumption,0
+909,2025-01-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-01-20,Consumption,0
+910,2025-01-20 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-01-20,Consumption,0
+911,2025-01-20 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-01-20,Consumption,0
+912,2025-01-20 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-01-20,Consumption,0
+907,2025-01-21 00:00:00,Fines,acct_3,21.0,BYN,tag_1,2025-01-21,Consumption,0
+908,2025-01-21 00:00:00,Taxi,acct_3,6.0,BYN,tag_1,2025-01-21,Consumption,0
+904,2025-01-22 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-01-22,Consumption,0
+905,2025-01-22 00:00:00,Cafe,acct_1,70.0,BYN,tag_1,2025-01-22,Consumption,0
+906,2025-01-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-01-22,Consumption,0
+901,2025-01-23 00:00:00,Other,acct_1,55.0,BYN,tag_1,2025-01-23,Unclassified,0
+902,2025-01-23 00:00:00,Other,acct_1,210.0,BYN,tag_1,2025-01-23,Unclassified,0
+903,2025-01-23 00:00:00,Other,acct_3,0.0,BYN,tag_1,2025-01-23,Unclassified,0
+898,2025-01-24 00:00:00,Food,acct_3,12.0,BYN,tag_1,2025-01-24,Consumption,0
+899,2025-01-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-24,Consumption,0
+900,2025-01-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-24,Consumption,0
+895,2025-01-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-01-25,Consumption,0
+896,2025-01-25 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-01-25,Consumption,0
+897,2025-01-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-01-25,Consumption,0
+892,2025-01-27 00:00:00,Taxi,acct_1,12.0,BYN,tag_1,2025-01-27,Consumption,0
+893,2025-01-27 00:00:00,Taxi,acct_1,4.0,BYN,tag_1,2025-01-27,Consumption,0
+894,2025-01-27 00:00:00,Food,acct_1,31.0,BYN,tag_1,2025-01-27,Consumption,0
+887,2025-01-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-28,Consumption,0
+888,2025-01-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-28,Consumption,0
+889,2025-01-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-28,Consumption,0
+890,2025-01-28 00:00:00,Public transport,acct_2,2.0,BYN,tag_4,2025-01-28,Consumption,0
+891,2025-01-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-01-28,Consumption,0
+886,2025-01-29 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-01-29,Consumption,0
+883,2025-01-30 00:00:00,Other,acct_1,60.0,BYN,tag_1,2025-01-30,Unclassified,0
+884,2025-01-30 00:00:00,Health,acct_1,23.0,BYN,tag_1,2025-01-30,Consumption,0
+885,2025-01-30 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-01-30,Consumption,0
+881,2025-01-31 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-01-31,Consumption,0
+882,2025-01-31 00:00:00,Other,acct_1,42.0,BYN,tag_1,2025-01-31,Unclassified,0
+880,2025-02-02 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-02-02,Consumption,0
+879,2025-02-03 00:00:00,Leisure,acct_1,26.0,BYN,tag_1,2025-02-03,Consumption,0
+875,2025-02-04 00:00:00,Cafe,acct_1,34.0,BYN,tag_1,2025-02-04,Consumption,0
+876,2025-02-04 00:00:00,Health,acct_1,48.0,BYN,tag_1,2025-02-04,Consumption,0
+877,2025-02-04 00:00:00,Public transport,acct_2,2.0,BYN,tag_3,2025-02-04,Consumption,0
+878,2025-02-04 00:00:00,Taxi,acct_1,15.0,BYN,tag_1,2025-02-04,Consumption,0
+872,2025-02-05 00:00:00,Other,acct_1,19.0,BYN,tag_1,2025-02-05,Unclassified,0
+873,2025-02-05 00:00:00,Other,acct_1,48.0,BYN,tag_1,2025-02-05,Unclassified,0
+874,2025-02-05 00:00:00,Other,acct_1,29.0,BYN,tag_1,2025-02-05,Unclassified,0
+870,2025-02-06 00:00:00,Cafe,acct_1,17.0,BYN,tag_1,2025-02-06,Consumption,0
+871,2025-02-06 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-02-06,Consumption,0
+866,2025-02-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-07,Consumption,0
+867,2025-02-07 00:00:00,Other,acct_1,16.0,BYN,tag_1,2025-02-07,Unclassified,0
+868,2025-02-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-07,Consumption,0
+869,2025-02-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-07,Consumption,0
+865,2025-02-10 00:00:00,Taxi,acct_1,8.0,BYN,tag_1,2025-02-10,Consumption,0
+864,2025-02-11 00:00:00,Health,acct_1,9.0,BYN,tag_1,2025-02-11,Consumption,0
+862,2025-02-13 00:00:00,University,acct_1,10.0,BYN,tag_1,2025-02-13,Consumption,0
+863,2025-02-13 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-02-13,Consumption,0
+861,2025-02-14 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-02-14,Consumption,0
+859,2025-02-15 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-02-15,Consumption,0
+860,2025-02-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-15,Consumption,0
+854,2025-02-17 00:00:00,Health,acct_1,19.0,BYN,tag_1,2025-02-17,Consumption,0
+855,2025-02-17 00:00:00,Health,acct_1,18.0,BYN,tag_1,2025-02-17,Consumption,0
+856,2025-02-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-02-17,Consumption,0
+857,2025-02-17 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-02-17,Consumption,0
+858,2025-02-17 00:00:00,University,acct_1,13.0,BYN,tag_1,2025-02-17,Consumption,0
+850,2025-02-18 00:00:00,Cafe,acct_1,71.0,BYN,tag_1,2025-02-18,Consumption,0
+851,2025-02-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-18,Consumption,0
+852,2025-02-18 00:00:00,University,acct_1,10.0,BYN,tag_1,2025-02-18,Consumption,0
+853,2025-02-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-18,Consumption,0
+846,2025-02-19 00:00:00,Food,acct_1,21.0,BYN,tag_1,2025-02-19,Consumption,0
+847,2025-02-19 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-19,Consumption,0
+848,2025-02-19 00:00:00,University,acct_1,8.0,BYN,tag_1,2025-02-19,Consumption,0
+849,2025-02-19 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-19,Consumption,0
+843,2025-02-21 00:00:00,Loan given,acct_1,59.0,BYN,tag_1,2025-02-21,Transfer / lending,0
+844,2025-02-21 00:00:00,Gifts,acct_1,18.0,BYN,tag_1,2025-02-21,Consumption,0
+845,2025-02-21 00:00:00,Food,acct_1,13.0,BYN,tag_1,2025-02-21,Consumption,0
+841,2025-02-22 00:00:00,Gifts,acct_1,11.0,BYN,tag_1,2025-02-22,Consumption,0
+842,2025-02-22 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-02-22,Consumption,0
+837,2025-02-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-25,Consumption,0
+838,2025-02-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-25,Consumption,0
+839,2025-02-25 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-02-25,Consumption,0
+840,2025-02-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-25,Consumption,0
+833,2025-02-26 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-26,Consumption,0
+834,2025-02-26 00:00:00,Public transport,acct_2,2.0,BYN,tag_4,2025-02-26,Consumption,0
+835,2025-02-26 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-26,Consumption,0
+836,2025-02-26 00:00:00,Leisure,acct_1,8.0,BYN,tag_1,2025-02-26,Consumption,0
+830,2025-02-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-02-27,Consumption,0
+831,2025-02-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-27,Consumption,0
+832,2025-02-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-27,Consumption,0
+827,2025-02-28 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-02-28,Consumption,0
+828,2025-02-28 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-02-28,Consumption,0
+829,2025-02-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-02-28,Consumption,0
+826,2025-03-01 00:00:00,Cafe,acct_1,24.0,BYN,tag_1,2025-03-01,Consumption,0
+823,2025-03-03 00:00:00,Public transport,acct_2,0.0,BYN,tag_4,2025-03-03,Consumption,0
+824,2025-03-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-03-03,Consumption,0
+825,2025-03-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-03,Consumption,0
+816,2025-03-04 00:00:00,Gifts,acct_3,0.0,BYN,tag_1,2025-03-04,Consumption,0
+817,2025-03-04 00:00:00,Gifts,acct_1,5.0,BYN,tag_1,2025-03-04,Consumption,0
+818,2025-03-04 00:00:00,Gifts,acct_1,89.0,BYN,tag_1,2025-03-04,Consumption,0
+819,2025-03-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-03-04,Consumption,0
+820,2025-03-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-04,Consumption,0
+821,2025-03-04 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-03-04,Consumption,0
+822,2025-03-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-04,Consumption,0
+809,2025-03-05 00:00:00,Loan given,acct_1,1172.0,BYN,tag_1,2025-03-05,Transfer / lending,0
+810,2025-03-05 00:00:00,Other,acct_1,1156.0,BYN,tag_1,2025-03-05,Unclassified,0
+811,2025-03-05 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-03-05,Consumption,0
+812,2025-03-05 00:00:00,Gifts,acct_1,11.0,BYN,tag_1,2025-03-05,Consumption,0
+813,2025-03-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-05,Consumption,0
+814,2025-03-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-05,Consumption,0
+815,2025-03-05 00:00:00,Gifts,acct_3,8.0,BYN,tag_1,2025-03-05,Consumption,0
+806,2025-03-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-03-06,Consumption,0
+807,2025-03-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-06,Consumption,0
+808,2025-03-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-06,Consumption,0
+802,2025-03-07 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-03-07,Consumption,0
+803,2025-03-07 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-03-07,Consumption,0
+804,2025-03-07 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-03-07,Consumption,0
+805,2025-03-07 00:00:00,Taxi,acct_1,11.0,BYN,tag_1,2025-03-07,Consumption,0
+801,2025-03-08 00:00:00,Gifts,acct_1,10.0,BYN,tag_1,2025-03-08,Consumption,0
+800,2025-03-09 00:00:00,Other,acct_3,43.0,BYN,tag_1,2025-03-09,Unclassified,0
+797,2025-03-10 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-03-10,Consumption,0
+798,2025-03-10 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-03-10,Consumption,0
+799,2025-03-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-03-10,Consumption,0
+793,2025-03-11 00:00:00,Gifts,acct_1,6.0,BYN,tag_1,2025-03-11,Consumption,0
+794,2025-03-11 00:00:00,Other,acct_3,7.0,BYN,tag_1,2025-03-11,Unclassified,0
+795,2025-03-11 00:00:00,Other,acct_3,5.0,BYN,tag_1,2025-03-11,Unclassified,0
+796,2025-03-11 00:00:00,Other,acct_3,36.0,BYN,tag_1,2025-03-11,Unclassified,0
+788,2025-03-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-12,Consumption,0
+789,2025-03-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-03-12,Consumption,0
+790,2025-03-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-12,Consumption,0
+791,2025-03-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-12,Consumption,0
+792,2025-03-12 00:00:00,Gifts,acct_1,82.0,BYN,tag_1,2025-03-12,Consumption,0
+784,2025-03-13 00:00:00,Gifts,acct_1,34.0,BYN,tag_1,2025-03-13,Consumption,0
+785,2025-03-13 00:00:00,Gifts,acct_1,24.0,BYN,tag_1,2025-03-13,Consumption,0
+786,2025-03-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-13,Consumption,0
+787,2025-03-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-13,Consumption,0
+782,2025-03-15 00:00:00,Other,acct_1,43.0,BYN,tag_1,2025-03-15,Unclassified,0
+783,2025-03-15 00:00:00,Other,acct_1,33.0,BYN,tag_1,2025-03-15,Unclassified,0
+781,2025-03-16 00:00:00,Taxi,acct_1,4.0,BYN,tag_1,2025-03-16,Consumption,0
+779,2025-03-17 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-03-17,Consumption,0
+780,2025-03-17 00:00:00,Cafe,acct_3,4.0,BYN,tag_1,2025-03-17,Consumption,0
+774,2025-03-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-03-18,Consumption,0
+775,2025-03-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-18,Consumption,0
+776,2025-03-18 00:00:00,Gifts,acct_1,21.0,BYN,tag_1,2025-03-18,Consumption,0
+777,2025-03-18 00:00:00,Health,acct_1,6.0,BYN,tag_1,2025-03-18,Consumption,0
+778,2025-03-18 00:00:00,Other,acct_1,53.0,BYN,tag_1,2025-03-18,Unclassified,0
+771,2025-03-19 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-03-19,Consumption,0
+772,2025-03-19 00:00:00,Taxi,acct_1,10.0,BYN,tag_1,2025-03-19,Consumption,0
+773,2025-03-19 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-03-19,Consumption,0
+769,2025-03-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-20,Consumption,0
+770,2025-03-20 00:00:00,Loan given,acct_1,12.0,BYN,tag_1,2025-03-20,Transfer / lending,0
+764,2025-03-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-03-21,Consumption,0
+765,2025-03-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-21,Consumption,0
+766,2025-03-21 00:00:00,Cafe,acct_3,0.0,BYN,tag_1,2025-03-21,Consumption,0
+767,2025-03-21 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-03-21,Consumption,0
+768,2025-03-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-21,Consumption,0
+763,2025-03-22 00:00:00,Taxi,acct_1,12.0,BYN,tag_1,2025-03-22,Consumption,0
+758,2025-03-24 00:00:00,Cafe,acct_3,24.0,BYN,tag_1,2025-03-24,Consumption,0
+759,2025-03-24 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-03-24,Consumption,0
+760,2025-03-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-24,Consumption,0
+761,2025-03-24 00:00:00,Cafe,acct_3,4.0,BYN,tag_1,2025-03-24,Consumption,0
+762,2025-03-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-24,Consumption,0
+752,2025-03-25 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-03-25,Consumption,0
+753,2025-03-25 00:00:00,Gifts,acct_1,29.0,BYN,tag_1,2025-03-25,Consumption,0
+754,2025-03-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-25,Consumption,0
+755,2025-03-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-03-25,Consumption,0
+756,2025-03-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-25,Consumption,0
+757,2025-03-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-25,Consumption,0
+749,2025-03-26 00:00:00,Gifts,acct_1,58.0,BYN,tag_1,2025-03-26,Consumption,0
+750,2025-03-26 00:00:00,Food,acct_3,14.0,BYN,tag_1,2025-03-26,Consumption,0
+751,2025-03-26 00:00:00,Leisure,acct_1,42.0,BYN,tag_1,2025-03-26,Consumption,0
+744,2025-03-27 00:00:00,Taxi,acct_3,16.0,BYN,tag_1,2025-03-27,Consumption,0
+745,2025-03-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-03-27,Consumption,0
+746,2025-03-27 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-03-27,Consumption,0
+747,2025-03-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-27,Consumption,0
+748,2025-03-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-27,Consumption,0
+736,2025-03-28 00:00:00,Taxi,acct_3,3.0,BYN,tag_1,2025-03-28,Consumption,0
+737,2025-03-28 00:00:00,Taxi,acct_3,2.0,BYN,tag_1,2025-03-28,Consumption,0
+738,2025-03-28 00:00:00,Other,acct_1,36.0,BYN,tag_1,2025-03-28,Unclassified,0
+739,2025-03-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-28,Consumption,0
+740,2025-03-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-03-28,Consumption,0
+741,2025-03-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-28,Consumption,0
+742,2025-03-28 00:00:00,Cafe,acct_3,6.0,BYN,tag_1,2025-03-28,Consumption,0
+743,2025-03-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-28,Consumption,0
+734,2025-03-29 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-03-29,Consumption,0
+735,2025-03-29 00:00:00,Food,acct_3,9.0,BYN,tag_1,2025-03-29,Consumption,0
+728,2025-03-31 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-31,Consumption,0
+729,2025-03-31 00:00:00,Taxi,acct_3,15.0,BYN,tag_1,2025-03-31,Consumption,0
+730,2025-03-31 00:00:00,Other,acct_3,12.0,BYN,tag_1,2025-03-31,Unclassified,0
+731,2025-03-31 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-03-31,Consumption,0
+732,2025-03-31 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-03-31,Consumption,0
+733,2025-03-31 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-03-31,Consumption,0
+722,2025-04-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-01,Consumption,0
+723,2025-04-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-01,Consumption,0
+724,2025-04-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-01,Consumption,0
+725,2025-04-01 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-04-01,Consumption,0
+726,2025-04-01 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-04-01,Consumption,0
+727,2025-04-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-01,Consumption,0
+713,2025-04-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-04-02,Consumption,0
+714,2025-04-02 00:00:00,Food,acct_3,4.0,BYN,tag_1,2025-04-02,Consumption,0
+715,2025-04-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-04-02,Consumption,0
+716,2025-04-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-02,Consumption,0
+717,2025-04-02 00:00:00,Public transport,acct_2,2.0,BYN,tag_3,2025-04-02,Consumption,0
+718,2025-04-02 00:00:00,Taxi,acct_3,7.0,BYN,tag_1,2025-04-02,Consumption,0
+719,2025-04-02 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-04-02,Consumption,0
+720,2025-04-02 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-04-02,Consumption,0
+721,2025-04-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-04-02,Consumption,0
+709,2025-04-03 00:00:00,Food,acct_1,14.0,BYN,tag_1,2025-04-03,Consumption,0
+710,2025-04-03 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-04-03,Consumption,0
+711,2025-04-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-03,Consumption,0
+712,2025-04-03 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-04-03,Consumption,0
+706,2025-04-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-04,Consumption,0
+707,2025-04-04 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-04-04,Consumption,0
+708,2025-04-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-04,Consumption,0
+704,2025-04-05 00:00:00,Taxi,acct_1,5.0,BYN,tag_1,2025-04-05,Consumption,0
+705,2025-04-05 00:00:00,Taxi,acct_1,13.0,BYN,tag_1,2025-04-05,Consumption,0
+700,2025-04-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-07,Consumption,0
+701,2025-04-07 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-04-07,Consumption,0
+702,2025-04-07 00:00:00,Leisure,acct_3,41.0,BYN,tag_1,2025-04-07,Consumption,0
+703,2025-04-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-07,Consumption,0
+695,2025-04-08 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-08,Consumption,0
+696,2025-04-08 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-08,Consumption,0
+697,2025-04-08 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-08,Consumption,0
+698,2025-04-08 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-04-08,Consumption,0
+699,2025-04-08 00:00:00,Taxi,acct_1,9.0,BYN,tag_1,2025-04-08,Consumption,0
+690,2025-04-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-09,Consumption,0
+691,2025-04-09 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-04-09,Consumption,0
+692,2025-04-09 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-04-09,Consumption,0
+693,2025-04-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-09,Consumption,0
+694,2025-04-09 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-04-09,Consumption,0
+686,2025-04-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-10,Consumption,0
+687,2025-04-10 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-04-10,Consumption,0
+688,2025-04-10 00:00:00,Taxi,acct_1,9.0,BYN,tag_1,2025-04-10,Consumption,0
+689,2025-04-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-10,Consumption,0
+684,2025-04-11 00:00:00,Clothes,acct_1,161.0,BYN,tag_1,2025-04-11,Consumption,0
+685,2025-04-11 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-11,Consumption,0
+682,2025-04-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-12,Consumption,0
+683,2025-04-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-12,Consumption,0
+677,2025-04-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-14,Consumption,0
+678,2025-04-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-04-14,Consumption,0
+679,2025-04-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-14,Consumption,0
+680,2025-04-14 00:00:00,Gifts,acct_1,9.0,BYN,tag_1,2025-04-14,Consumption,0
+681,2025-04-14 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-04-14,Consumption,0
+673,2025-04-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-04-15,Consumption,0
+674,2025-04-15 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-04-15,Consumption,0
+675,2025-04-15 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-04-15,Consumption,0
+676,2025-04-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-04-15,Consumption,0
+669,2025-04-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-04-16,Consumption,0
+670,2025-04-16 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-04-16,Consumption,0
+671,2025-04-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-16,Consumption,0
+672,2025-04-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-16,Consumption,0
+668,2025-04-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-17,Consumption,0
+664,2025-04-18 00:00:00,Cafe,acct_1,15.0,BYN,tag_1,2025-04-18,Consumption,0
+665,2025-04-18 00:00:00,Gifts,acct_3,12.0,BYN,tag_1,2025-04-18,Consumption,0
+666,2025-04-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-18,Consumption,0
+667,2025-04-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-18,Consumption,0
+663,2025-04-19 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-04-19,Consumption,0
+660,2025-04-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-04-21,Consumption,0
+661,2025-04-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-04-21,Consumption,0
+662,2025-04-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-21,Consumption,0
+656,2025-04-22 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-04-22,Consumption,0
+657,2025-04-22 00:00:00,Cafe,acct_1,23.0,BYN,tag_1,2025-04-22,Consumption,0
+658,2025-04-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-22,Consumption,0
+659,2025-04-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-22,Consumption,0
+651,2025-04-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-04-23,Consumption,0
+652,2025-04-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-04-23,Consumption,0
+653,2025-04-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-23,Consumption,0
+654,2025-04-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-23,Consumption,0
+655,2025-04-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-04-23,Consumption,0
+647,2025-04-25 00:00:00,Food,acct_1,16.0,BYN,tag_1,2025-04-25,Consumption,0
+648,2025-04-25 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-04-25,Consumption,0
+649,2025-04-25 00:00:00,Health,acct_1,25.0,BYN,tag_1,2025-04-25,Consumption,0
+650,2025-04-25 00:00:00,Taxi,acct_1,11.0,BYN,tag_1,2025-04-25,Consumption,0
+645,2025-04-26 00:00:00,Taxi,acct_1,12.0,BYN,tag_1,2025-04-26,Consumption,0
+646,2025-04-26 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-04-26,Consumption,0
+641,2025-04-27 00:00:00,Cafe,acct_3,0.0,BYN,tag_1,2025-04-27,Consumption,0
+642,2025-04-27 00:00:00,Cafe,acct_3,0.0,BYN,tag_1,2025-04-27,Consumption,0
+643,2025-04-27 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-04-27,Consumption,0
+644,2025-04-27 00:00:00,Leisure,acct_1,5.0,BYN,tag_1,2025-04-27,Consumption,0
+640,2025-04-28 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-04-28,Consumption,0
+639,2025-04-29 00:00:00,Other,acct_1,654.0,BYN,tag_1,2025-04-29,Unclassified,0
+637,2025-05-01 00:00:00,Taxi,acct_1,12.0,BYN,tag_1,2025-05-01,Consumption,0
+638,2025-05-01 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-05-01,Consumption,0
+634,2025-05-02 00:00:00,Leisure,acct_1,33.0,BYN,tag_1,2025-05-02,Consumption,0
+635,2025-05-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-02,Consumption,0
+636,2025-05-02 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-05-02,Consumption,0
+632,2025-05-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-03,Consumption,0
+633,2025-05-03 00:00:00,Taxi,acct_1,16.0,BYN,tag_1,2025-05-03,Consumption,0
+630,2025-05-04 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-05-04,Consumption,0
+631,2025-05-04 00:00:00,Cafe,acct_1,17.0,BYN,tag_1,2025-05-04,Consumption,0
+626,2025-05-05 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-05-05,Consumption,0
+627,2025-05-05 00:00:00,Taxi,acct_1,14.0,BYN,tag_1,2025-05-05,Consumption,0
+628,2025-05-05 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-05-05,Consumption,0
+629,2025-05-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-05,Consumption,0
+622,2025-05-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-05-06,Consumption,0
+623,2025-05-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-06,Consumption,0
+624,2025-05-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-06,Consumption,0
+625,2025-05-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-06,Consumption,0
+618,2025-05-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-07,Consumption,0
+619,2025-05-07 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-05-07,Consumption,0
+620,2025-05-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-07,Consumption,0
+621,2025-05-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-07,Consumption,0
+617,2025-05-08 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-08,Consumption,0
+614,2025-05-09 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-05-09,Consumption,0
+615,2025-05-09 00:00:00,Gifts,acct_1,9.0,BYN,tag_1,2025-05-09,Consumption,0
+616,2025-05-09 00:00:00,Gifts,acct_1,8.0,BYN,tag_1,2025-05-09,Consumption,0
+613,2025-05-11 00:00:00,Taxi,acct_1,10.0,BYN,tag_1,2025-05-11,Consumption,0
+610,2025-05-12 00:00:00,Gifts,acct_1,42.0,BYN,tag_1,2025-05-12,Consumption,0
+611,2025-05-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-05-12,Consumption,0
+612,2025-05-12 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-05-12,Consumption,0
+606,2025-05-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-13,Consumption,0
+607,2025-05-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-13,Consumption,0
+608,2025-05-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-13,Consumption,0
+609,2025-05-13 00:00:00,Cafe,acct_1,8.0,BYN,tag_1,2025-05-13,Consumption,0
+603,2025-05-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-14,Consumption,0
+604,2025-05-14 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-05-14,Consumption,0
+605,2025-05-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-14,Consumption,0
+597,2025-05-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-05-15,Consumption,0
+598,2025-05-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-15,Consumption,0
+599,2025-05-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-15,Consumption,0
+600,2025-05-15 00:00:00,Gifts,acct_1,33.0,BYN,tag_1,2025-05-15,Consumption,0
+601,2025-05-15 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-05-15,Consumption,0
+602,2025-05-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-15,Consumption,0
+595,2025-05-16 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-05-16,Consumption,0
+596,2025-05-16 00:00:00,Taxi,acct_1,14.0,BYN,tag_1,2025-05-16,Consumption,0
+593,2025-05-18 00:00:00,Gifts,acct_1,9.0,BYN,tag_1,2025-05-18,Consumption,0
+594,2025-05-18 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-05-18,Consumption,0
+591,2025-05-19 00:00:00,Job,acct_3,3.0,BYN,2th_work,2025-05-19,Consumption,0
+592,2025-05-19 00:00:00,Job,acct_3,23.0,BYN,tag_1,2025-05-19,Consumption,0
+588,2025-05-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-05-20,Consumption,0
+589,2025-05-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-20,Consumption,0
+590,2025-05-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-20,Consumption,0
+583,2025-05-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-05-21,Consumption,0
+584,2025-05-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-21,Consumption,0
+585,2025-05-21 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-05-21,Consumption,0
+586,2025-05-21 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-05-21,Consumption,0
+587,2025-05-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-21,Consumption,0
+581,2025-05-22 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-05-22,Consumption,0
+582,2025-05-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-22,Consumption,0
+577,2025-05-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-05-23,Consumption,0
+578,2025-05-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-23,Consumption,0
+579,2025-05-23 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-05-23,Consumption,0
+580,2025-05-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-23,Consumption,0
+573,2025-05-24 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-05-24,Consumption,0
+574,2025-05-24 00:00:00,Cafe,acct_1,20.0,BYN,tag_1,2025-05-24,Consumption,0
+575,2025-05-24 00:00:00,Leisure,acct_3,42.0,BYN,tag_1,2025-05-24,Consumption,0
+576,2025-05-24 00:00:00,Taxi,acct_1,24.0,BYN,tag_1,2025-05-24,Consumption,0
+570,2025-05-25 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-05-25,Consumption,0
+571,2025-05-25 00:00:00,Taxi,acct_3,18.0,BYN,tag_1,2025-05-25,Consumption,0
+572,2025-05-25 00:00:00,Gifts,acct_1,139.0,BYN,tag_1,2025-05-25,Consumption,0
+566,2025-05-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-27,Consumption,0
+567,2025-05-27 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-05-27,Consumption,0
+568,2025-05-27 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-05-27,Consumption,0
+569,2025-05-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-27,Consumption,0
+562,2025-05-28 00:00:00,Public transport,acct_2,2.0,BYN,tag_6,2025-05-28,Consumption,0
+563,2025-05-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-28,Consumption,0
+564,2025-05-28 00:00:00,Cafe,acct_3,6.0,BYN,tag_1,2025-05-28,Consumption,0
+565,2025-05-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-05-28,Consumption,0
+558,2025-05-29 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-05-29,Consumption,0
+559,2025-05-29 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-05-29,Consumption,0
+560,2025-05-29 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-05-29,Consumption,0
+561,2025-05-29 00:00:00,University,acct_3,2.0,BYN,tag_1,2025-05-29,Consumption,0
+555,2025-05-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-30,Consumption,0
+556,2025-05-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-05-30,Consumption,0
+557,2025-05-30 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-05-30,Consumption,0
+551,2025-06-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-02,Consumption,0
+552,2025-06-02 00:00:00,Public transport,acct_1,5.0,BYN,tag_4,2025-06-02,Consumption,0
+553,2025-06-02 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-06-02,Consumption,0
+554,2025-06-02 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-06-02,Consumption,0
+545,2025-06-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-03,Consumption,0
+546,2025-06-03 00:00:00,Food,acct_1,23.0,BYN,tag_1,2025-06-03,Consumption,0
+547,2025-06-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-03,Consumption,0
+548,2025-06-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-03,Consumption,0
+549,2025-06-03 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-06-03,Consumption,0
+550,2025-06-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-03,Consumption,0
+543,2025-06-04 00:00:00,Health,acct_1,27.0,BYN,tag_1,2025-06-04,Consumption,0
+544,2025-06-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-04,Consumption,0
+541,2025-06-06 00:00:00,Taxi,acct_1,15.0,BYN,tag_1,2025-06-06,Consumption,0
+542,2025-06-06 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-06-06,Consumption,0
+539,2025-06-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-07,Consumption,0
+540,2025-06-07 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-06-07,Consumption,0
+537,2025-06-08 00:00:00,Food,acct_3,19.0,BYN,tag_1,2025-06-08,Consumption,0
+538,2025-06-08 00:00:00,Gifts,acct_1,10.0,BYN,tag_1,2025-06-08,Consumption,0
+533,2025-06-09 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-06-09,Consumption,0
+534,2025-06-09 00:00:00,Taxi,acct_3,11.0,BYN,tag_1,2025-06-09,Consumption,0
+535,2025-06-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-09,Consumption,0
+536,2025-06-09 00:00:00,Loan given,acct_1,18.0,BYN,tag_1,2025-06-09,Transfer / lending,0
+526,2025-06-10 00:00:00,Taxi,acct_3,13.0,BYN,tag_1,2025-06-10,Consumption,0
+527,2025-06-10 00:00:00,Taxi,acct_1,10.0,BYN,tag_1,2025-06-10,Consumption,0
+528,2025-06-10 00:00:00,Health,acct_1,12.0,BYN,tag_1,2025-06-10,Consumption,0
+529,2025-06-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-10,Consumption,0
+530,2025-06-10 00:00:00,Health,acct_1,43.0,BYN,tag_1,2025-06-10,Consumption,0
+531,2025-06-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-10,Consumption,0
+532,2025-06-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-10,Consumption,0
+523,2025-06-11 00:00:00,Health,acct_1,43.0,BYN,tag_1,2025-06-11,Consumption,0
+524,2025-06-11 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-06-11,Consumption,0
+525,2025-06-11 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-11,Consumption,0
+522,2025-06-12 00:00:00,Food,acct_1,16.0,BYN,tag_1,2025-06-12,Consumption,0
+521,2025-06-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-13,Consumption,0
+519,2025-06-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-14,Consumption,0
+520,2025-06-14 00:00:00,Taxi,acct_1,16.0,BYN,tag_1,2025-06-14,Consumption,0
+512,2025-06-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-06-16,Consumption,0
+513,2025-06-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_6,2025-06-16,Consumption,0
+514,2025-06-16 00:00:00,Health,acct_1,5.0,BYN,tag_1,2025-06-16,Consumption,0
+515,2025-06-16 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-06-16,Consumption,0
+516,2025-06-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-16,Consumption,0
+517,2025-06-16 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-06-16,Consumption,0
+518,2025-06-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-16,Consumption,0
+511,2025-06-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-17,Consumption,0
+508,2025-06-18 00:00:00,Leisure,acct_1,28.0,BYN,tag_1,2025-06-18,Consumption,0
+509,2025-06-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-18,Consumption,0
+510,2025-06-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-18,Consumption,0
+506,2025-06-19 00:00:00,Cafe,acct_1,15.0,BYN,tag_1,2025-06-19,Consumption,0
+507,2025-06-19 00:00:00,Taxi,acct_1,11.0,BYN,2th_work,2025-06-19,Consumption,0
+499,2025-06-20 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-06-20,Consumption,0
+500,2025-06-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-20,Consumption,0
+501,2025-06-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-20,Consumption,0
+502,2025-06-20 00:00:00,Taxi,acct_1,21.0,BYN,tag_5,2025-06-20,Consumption,0
+503,2025-06-20 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-06-20,Consumption,0
+504,2025-06-20 00:00:00,Cafe,acct_1,29.0,BYN,tag_1,2025-06-20,Consumption,0
+505,2025-06-20 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-06-20,Consumption,0
+498,2025-06-21 00:00:00,Health,acct_1,25.0,BYN,tag_1,2025-06-21,Consumption,0
+497,2025-06-22 00:00:00,Leisure,acct_1,8.0,BYN,tag_1,2025-06-22,Consumption,0
+496,2025-06-23 00:00:00,Cafe,acct_1,16.0,BYN,tag_1,2025-06-23,Consumption,0
+493,2025-06-24 00:00:00,Taxi,acct_1,16.0,BYN,tag_1,2025-06-24,Consumption,0
+494,2025-06-24 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-06-24,Consumption,0
+495,2025-06-24 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-06-24,Consumption,0
+488,2025-06-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-25,Consumption,0
+489,2025-06-25 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-06-25,Consumption,0
+490,2025-06-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-25,Consumption,0
+491,2025-06-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-25,Consumption,0
+492,2025-06-25 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-06-25,Consumption,0
+486,2025-06-26 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-06-26,Consumption,0
+487,2025-06-26 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-26,Consumption,0
+481,2025-06-27 00:00:00,Taxi,acct_1,18.0,BYN,tag_1,2025-06-27,Consumption,0
+482,2025-06-27 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-06-27,Consumption,0
+483,2025-06-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-27,Consumption,0
+484,2025-06-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-06-27,Consumption,0
+485,2025-06-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-27,Consumption,0
+477,2025-06-28 00:00:00,Leisure,acct_3,11.0,BYN,tag_1,2025-06-28,Consumption,0
+478,2025-06-28 00:00:00,Cafe,acct_1,20.0,BYN,tag_1,2025-06-28,Consumption,0
+479,2025-06-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-06-28,Consumption,0
+480,2025-06-28 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-06-28,Consumption,0
+476,2025-06-29 00:00:00,Food,acct_1,17.0,BYN,tag_1,2025-06-29,Consumption,0
+471,2025-06-30 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-06-30,Consumption,0
+472,2025-06-30 00:00:00,Cafe,acct_1,21.0,BYN,tag_1,2025-06-30,Consumption,0
+473,2025-06-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-30,Consumption,0
+474,2025-06-30 00:00:00,Food,acct_1,8.0,BYN,tag_1,2025-06-30,Consumption,0
+475,2025-06-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-06-30,Consumption,0
+470,2025-07-01 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-07-01,Consumption,0
+464,2025-07-02 00:00:00,Gifts,acct_1,59.0,BYN,tag_1,2025-07-02,Consumption,0
+465,2025-07-02 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-07-02,Consumption,0
+466,2025-07-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-02,Consumption,0
+467,2025-07-02 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-07-02,Consumption,0
+468,2025-07-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-02,Consumption,0
+469,2025-07-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-02,Consumption,0
+462,2025-07-03 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-07-03,Consumption,0
+463,2025-07-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-07-03,Consumption,0
+457,2025-07-04 00:00:00,Food,acct_1,15.0,BYN,tag_1,2025-07-04,Consumption,0
+458,2025-07-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-04,Consumption,0
+459,2025-07-04 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-07-04,Consumption,0
+460,2025-07-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-04,Consumption,0
+461,2025-07-04 00:00:00,Leisure,acct_1,21.0,BYN,tag_1,2025-07-04,Consumption,0
+455,2025-07-05 00:00:00,Taxi,acct_1,11.0,BYN,tag_1,2025-07-05,Consumption,0
+456,2025-07-05 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-07-05,Consumption,0
+449,2025-07-06 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-07-06,Consumption,0
+450,2025-07-06 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-07-06,Consumption,0
+451,2025-07-06 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-07-06,Consumption,0
+452,2025-07-06 00:00:00,Leisure,acct_1,28.0,BYN,tag_1,2025-07-06,Consumption,0
+453,2025-07-06 00:00:00,Food,acct_1,23.0,BYN,tag_1,2025-07-06,Consumption,0
+454,2025-07-06 00:00:00,Loan given,acct_1,17.0,BYN,tag_1,2025-07-06,Transfer / lending,0
+443,2025-07-07 00:00:00,Job,acct_3,32.0,BYN,2th_work,2025-07-07,Consumption,0
+444,2025-07-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-07,Consumption,0
+445,2025-07-07 00:00:00,Taxi,acct_1,9.0,BYN,tag_1,2025-07-07,Consumption,0
+446,2025-07-07 00:00:00,Taxi,acct_1,17.0,BYN,tag_1,2025-07-07,Consumption,0
+447,2025-07-07 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-07-07,Consumption,0
+448,2025-07-07 00:00:00,Cafe,acct_1,10.0,BYN,tag_1,2025-07-07,Consumption,0
+441,2025-07-08 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-07-08,Consumption,0
+442,2025-07-08 00:00:00,Cafe,acct_3,10.0,BYN,tag_1,2025-07-08,Consumption,0
+435,2025-07-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-09,Consumption,0
+436,2025-07-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-09,Consumption,0
+437,2025-07-09 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-07-09,Consumption,0
+438,2025-07-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-09,Consumption,0
+439,2025-07-09 00:00:00,Cafe,acct_3,14.0,BYN,tag_1,2025-07-09,Consumption,0
+440,2025-07-09 00:00:00,Cafe,acct_3,4.0,BYN,tag_1,2025-07-09,Consumption,0
+431,2025-07-11 00:00:00,Gifts,acct_1,4.0,BYN,tag_1,2025-07-11,Consumption,0
+432,2025-07-11 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-11,Consumption,0
+433,2025-07-11 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-07-11,Consumption,0
+434,2025-07-11 00:00:00,Food,acct_1,27.0,BYN,tag_1,2025-07-11,Consumption,0
+427,2025-07-12 00:00:00,Gifts,acct_1,36.0,BYN,tag_1,2025-07-12,Consumption,0
+428,2025-07-12 00:00:00,Food,acct_1,12.0,BYN,tag_1,2025-07-12,Consumption,0
+429,2025-07-12 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-07-12,Consumption,0
+430,2025-07-12 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-07-12,Consumption,0
+426,2025-07-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-15,Consumption,0
+420,2025-07-16 00:00:00,Fines,acct_1,24.0,BYN,tag_1,2025-07-16,Consumption,0
+421,2025-07-16 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-07-16,Consumption,0
+422,2025-07-16 00:00:00,Taxi,acct_1,21.0,BYN,tag_1,2025-07-16,Consumption,0
+423,2025-07-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-16,Consumption,0
+424,2025-07-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-16,Consumption,0
+425,2025-07-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-16,Consumption,0
+417,2025-07-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-17,Consumption,0
+418,2025-07-17 00:00:00,Health,acct_1,36.0,BYN,tag_1,2025-07-17,Consumption,0
+419,2025-07-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-17,Consumption,0
+416,2025-07-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-18,Consumption,0
+414,2025-07-19 00:00:00,Food,acct_1,40.0,BYN,tag_1,2025-07-19,Consumption,0
+415,2025-07-19 00:00:00,Job,acct_3,11.0,BYN,tag_1,2025-07-19,Consumption,0
+408,2025-07-20 00:00:00,Taxi,acct_3,14.0,BYN,tag_1,2025-07-20,Consumption,0
+409,2025-07-20 00:00:00,Public transport,acct_2,2.0,BYN,tag_3,2025-07-20,Consumption,0
+410,2025-07-20 00:00:00,Job,acct_1,64.0,BYN,tag_1,2025-07-20,Consumption,0
+411,2025-07-20 00:00:00,Cafe,acct_1,8.0,BYN,tag_1,2025-07-20,Consumption,0
+412,2025-07-20 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-07-20,Consumption,0
+413,2025-07-20 00:00:00,Leisure,acct_1,11.0,BYN,tag_1,2025-07-20,Consumption,0
+401,2025-07-21 00:00:00,Food,acct_1,27.0,BYN,tag_1,2025-07-21,Consumption,0
+402,2025-07-21 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-07-21,Consumption,0
+403,2025-07-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-21,Consumption,0
+404,2025-07-21 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-07-21,Consumption,0
+405,2025-07-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-21,Consumption,0
+406,2025-07-21 00:00:00,Food,acct_3,3.0,BYN,tag_1,2025-07-21,Consumption,0
+407,2025-07-21 00:00:00,Leisure,acct_3,11.0,BYN,tag_1,2025-07-21,Consumption,0
+397,2025-07-22 00:00:00,Public transport,acct_2,2.0,BYN,tag_4,2025-07-22,Consumption,0
+398,2025-07-22 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-07-22,Consumption,0
+399,2025-07-22 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-07-22,Consumption,0
+400,2025-07-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-22,Consumption,0
+396,2025-07-23 00:00:00,Food,acct_1,16.0,BYN,tag_1,2025-07-23,Consumption,0
+395,2025-07-28 00:00:00,Health,acct_1,12.0,BYN,tag_1,2025-07-28,Consumption,0
+394,2025-07-29 00:00:00,Other,acct_3,0.0,BYN,tag_1,2025-07-29,Unclassified,0
+392,2025-07-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-30,Consumption,0
+393,2025-07-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-30,Consumption,0
+388,2025-07-31 00:00:00,Health,acct_3,31.0,BYN,tag_1,2025-07-31,Consumption,0
+389,2025-07-31 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-07-31,Consumption,0
+390,2025-07-31 00:00:00,Food,acct_3,14.0,BYN,tag_1,2025-07-31,Consumption,0
+391,2025-07-31 00:00:00,Leisure,acct_1,10.0,BYN,tag_1,2025-07-31,Consumption,0
+386,2025-08-01 00:00:00,Food,acct_3,5.0,BYN,tag_1,2025-08-01,Consumption,0
+387,2025-08-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-01,Consumption,0
+385,2025-08-02 00:00:00,Cafe,acct_1,18.0,BYN,tag_1,2025-08-02,Consumption,0
+382,2025-08-03 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-08-03,Consumption,0
+383,2025-08-03 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-08-03,Consumption,0
+384,2025-08-03 00:00:00,Cafe,acct_1,34.0,BYN,tag_1,2025-08-03,Consumption,0
+379,2025-08-04 00:00:00,Public transport,acct_2,3.0,BYN,tag_4,2025-08-04,Consumption,0
+380,2025-08-04 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-08-04,Consumption,0
+381,2025-08-04 00:00:00,Taxi,acct_1,5.0,BYN,tag_1,2025-08-04,Consumption,0
+376,2025-08-05 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-08-05,Consumption,0
+377,2025-08-05 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-08-05,Consumption,0
+378,2025-08-05 00:00:00,Loan given,acct_1,59.0,BYN,tag_1,2025-08-05,Transfer / lending,0
+375,2025-08-06 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-08-06,Consumption,0
+374,2025-08-08 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-08-08,Consumption,0
+372,2025-08-11 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-08-11,Consumption,0
+373,2025-08-11 00:00:00,Public transport,acct_1,5.0,BYN,tag_4,2025-08-11,Consumption,0
+368,2025-08-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-08-12,Consumption,0
+369,2025-08-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-12,Consumption,0
+370,2025-08-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-08-12,Consumption,0
+371,2025-08-12 00:00:00,Leisure,acct_1,25.0,BYN,tag_1,2025-08-12,Consumption,0
+365,2025-08-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-08-13,Consumption,0
+366,2025-08-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-13,Consumption,0
+367,2025-08-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-08-13,Consumption,0
+364,2025-08-14 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-08-14,Consumption,0
+358,2025-08-15 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-08-15,Consumption,0
+359,2025-08-15 00:00:00,Food,acct_1,22.0,BYN,tag_1,2025-08-15,Consumption,0
+360,2025-08-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-15,Consumption,0
+361,2025-08-15 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-08-15,Consumption,0
+362,2025-08-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-08-15,Consumption,0
+363,2025-08-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-15,Consumption,0
+356,2025-08-16 00:00:00,Gifts,acct_1,10.0,BYN,tag_1,2025-08-16,Consumption,0
+357,2025-08-16 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-08-16,Consumption,0
+352,2025-08-17 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-08-17,Consumption,0
+353,2025-08-17 00:00:00,Cafe,acct_1,20.0,BYN,tag_1,2025-08-17,Consumption,0
+354,2025-08-17 00:00:00,Leisure,acct_1,11.0,BYN,tag_1,2025-08-17,Consumption,0
+355,2025-08-17 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-08-17,Consumption,0
+351,2025-08-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-08-18,Consumption,0
+349,2025-08-19 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-08-19,Consumption,0
+350,2025-08-19 00:00:00,Bought for myself,acct_1,71.0,BYN,tag_1,2025-08-19,Consumption,0
+345,2025-08-20 00:00:00,Cafe,acct_3,8.0,BYN,tag_1,2025-08-20,Consumption,0
+346,2025-08-20 00:00:00,Leisure,acct_1,5.0,BYN,tag_1,2025-08-20,Consumption,0
+347,2025-08-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-20,Consumption,0
+348,2025-08-20 00:00:00,Taxi,acct_1,12.0,BYN,tag_1,2025-08-20,Consumption,0
+344,2025-08-21 00:00:00,Food,acct_3,5.0,BYN,tag_1,2025-08-21,Consumption,0
+338,2025-08-22 00:00:00,Food,acct_3,4.0,BYN,tag_1,2025-08-22,Consumption,0
+339,2025-08-22 00:00:00,Food,acct_3,6.0,BYN,tag_1,2025-08-22,Consumption,0
+340,2025-08-22 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-08-22,Consumption,0
+341,2025-08-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-22,Consumption,0
+342,2025-08-22 00:00:00,Leisure,acct_1,16.0,BYN,tag_1,2025-08-22,Consumption,0
+343,2025-08-22 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-08-22,Consumption,0
+335,2025-08-23 00:00:00,Food,acct_1,55.0,BYN,tag_1,2025-08-23,Consumption,0
+336,2025-08-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-23,Consumption,0
+337,2025-08-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-23,Consumption,0
+331,2025-08-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-25,Consumption,0
+332,2025-08-25 00:00:00,Food,acct_3,3.0,BYN,tag_1,2025-08-25,Consumption,0
+333,2025-08-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-25,Consumption,0
+334,2025-08-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-25,Consumption,0
+327,2025-08-26 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-26,Consumption,0
+328,2025-08-26 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-08-26,Consumption,0
+329,2025-08-26 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-08-26,Consumption,0
+330,2025-08-26 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-26,Consumption,0
+323,2025-08-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-27,Consumption,0
+324,2025-08-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-27,Consumption,0
+325,2025-08-27 00:00:00,Cafe,acct_3,13.0,BYN,tag_1,2025-08-27,Consumption,0
+326,2025-08-27 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-08-27,Consumption,0
+318,2025-08-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-08-28,Consumption,0
+319,2025-08-28 00:00:00,Gifts,acct_1,11.0,BYN,tag_1,2025-08-28,Consumption,0
+320,2025-08-28 00:00:00,Leisure,acct_1,93.0,BYN,tag_1,2025-08-28,Consumption,0
+321,2025-08-28 00:00:00,Gifts,acct_1,32.0,BYN,tag_1,2025-08-28,Consumption,0
+322,2025-08-28 00:00:00,Public transport,acct_2,2.0,BYN,tag_4,2025-08-28,Consumption,0
+317,2025-08-29 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-08-29,Consumption,0
+314,2025-08-30 00:00:00,Cafe,acct_1,22.0,BYN,tag_1,2025-08-30,Consumption,0
+315,2025-08-30 00:00:00,Bought for myself,acct_1,9.0,BYN,tag_1,2025-08-30,Consumption,0
+316,2025-08-30 00:00:00,Public transport,acct_1,10.0,BYN,tag_1,2025-08-30,Consumption,0
+307,2025-08-31 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-08-31,Consumption,0
+308,2025-08-31 00:00:00,Cafe,acct_1,17.0,BYN,tag_1,2025-08-31,Consumption,0
+309,2025-08-31 00:00:00,Cafe,acct_1,55.0,BYN,tag_1,2025-08-31,Consumption,0
+310,2025-08-31 00:00:00,Taxi,acct_1,12.0,BYN,tag_1,2025-08-31,Consumption,0
+311,2025-08-31 00:00:00,Public transport,acct_1,10.0,BYN,tag_1,2025-08-31,Consumption,0
+312,2025-08-31 00:00:00,Leisure,acct_1,12.0,BYN,tag_1,2025-08-31,Consumption,0
+313,2025-08-31 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-08-31,Consumption,0
+304,2025-09-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-01,Consumption,0
+305,2025-09-01 00:00:00,Leisure,acct_1,21.0,BYN,tag_1,2025-09-01,Consumption,0
+306,2025-09-01 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-09-01,Consumption,0
+302,2025-09-02 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-02,Consumption,0
+303,2025-09-02 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-09-02,Consumption,0
+298,2025-09-03 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-09-03,Consumption,0
+299,2025-09-03 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-09-03,Consumption,0
+300,2025-09-03 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-09-03,Consumption,0
+301,2025-09-03 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-09-03,Consumption,0
+297,2025-09-04 00:00:00,Food,acct_1,15.0,BYN,tag_1,2025-09-04,Consumption,0
+293,2025-09-05 00:00:00,Gifts,acct_1,5.0,BYN,tag_1,2025-09-05,Consumption,0
+294,2025-09-05 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-05,Consumption,0
+295,2025-09-05 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-09-05,Consumption,0
+296,2025-09-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-05,Consumption,0
+284,2025-09-06 00:00:00,Taxi,acct_1,20.0,BYN,tag_1,2025-09-06,Consumption,0
+285,2025-09-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-09-06,Consumption,0
+286,2025-09-06 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-09-06,Consumption,0
+287,2025-09-06 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-09-06,Consumption,0
+288,2025-09-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-06,Consumption,0
+289,2025-09-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-06,Consumption,0
+290,2025-09-06 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-06,Consumption,0
+291,2025-09-06 00:00:00,Taxi,acct_1,9.0,BYN,tag_1,2025-09-06,Consumption,0
+292,2025-09-06 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-09-06,Consumption,0
+282,2025-09-07 00:00:00,Taxi,acct_1,18.0,BYN,tag_1,2025-09-07,Consumption,0
+283,2025-09-07 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-07,Consumption,0
+279,2025-09-08 00:00:00,University,acct_1,17.0,BYN,tag_1,2025-09-08,Consumption,0
+280,2025-09-08 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-08,Consumption,0
+281,2025-09-08 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-08,Consumption,0
+274,2025-09-09 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-09-09,Consumption,0
+275,2025-09-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-09,Consumption,0
+276,2025-09-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-09,Consumption,0
+277,2025-09-09 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-09-09,Consumption,0
+278,2025-09-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-09,Consumption,0
+271,2025-09-10 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-09-10,Consumption,0
+272,2025-09-10 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-09-10,Consumption,0
+273,2025-09-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-10,Consumption,0
+266,2025-09-11 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-09-11,Consumption,0
+267,2025-09-11 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-11,Consumption,0
+268,2025-09-11 00:00:00,Loan given,acct_1,457.0,BYN,tag_1,2025-09-11,Transfer / lending,0
+269,2025-09-11 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-09-11,Consumption,0
+270,2025-09-11 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-09-11,Consumption,0
+264,2025-09-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-12,Consumption,0
+265,2025-09-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-12,Consumption,0
+261,2025-09-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-13,Consumption,0
+262,2025-09-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-13,Consumption,0
+263,2025-09-13 00:00:00,Taxi,acct_1,6.0,BYN,tag_1,2025-09-13,Consumption,0
+256,2025-09-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-14,Consumption,0
+257,2025-09-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-14,Consumption,0
+258,2025-09-14 00:00:00,University,acct_1,5.0,BYN,tag_1,2025-09-14,Consumption,0
+259,2025-09-14 00:00:00,Taxi,acct_1,15.0,BYN,tag_1,2025-09-14,Consumption,0
+260,2025-09-14 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-09-14,Consumption,0
+255,2025-09-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-15,Consumption,0
+254,2025-09-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-16,Consumption,0
+250,2025-09-17 00:00:00,Health,acct_1,73.0,BYN,tag_1,2025-09-17,Consumption,0
+251,2025-09-17 00:00:00,University,acct_1,12.0,BYN,tag_1,2025-09-17,Consumption,0
+252,2025-09-17 00:00:00,Cafe,acct_3,4.0,BYN,tag_1,2025-09-17,Consumption,0
+253,2025-09-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-17,Consumption,0
+248,2025-09-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-20,Consumption,0
+249,2025-09-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_4,2025-09-20,Consumption,0
+246,2025-09-21 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-09-21,Consumption,0
+247,2025-09-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-21,Consumption,0
+243,2025-09-22 00:00:00,Cafe,acct_3,8.0,BYN,tag_1,2025-09-22,Consumption,0
+244,2025-09-22 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-22,Consumption,0
+245,2025-09-22 00:00:00,Gifts,acct_3,12.0,BYN,tag_1,2025-09-22,Consumption,0
+240,2025-09-23 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-23,Consumption,0
+241,2025-09-23 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-23,Consumption,0
+242,2025-09-23 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-09-23,Consumption,0
+233,2025-09-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-24,Consumption,0
+234,2025-09-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-24,Consumption,0
+235,2025-09-24 00:00:00,Cafe,acct_1,16.0,BYN,tag_1,2025-09-24,Consumption,0
+236,2025-09-24 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-09-24,Consumption,0
+237,2025-09-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-09-24,Consumption,0
+238,2025-09-24 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-09-24,Consumption,0
+239,2025-09-24 00:00:00,Food,acct_3,11.0,BYN,tag_1,2025-09-24,Consumption,0
+228,2025-09-25 00:00:00,Food,acct_1,81.0,BYN,tag_1,2025-09-25,Consumption,0
+229,2025-09-25 00:00:00,Food,acct_1,313.0,BYN,tag_1,2025-09-25,Consumption,0
+230,2025-09-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-25,Consumption,0
+231,2025-09-25 00:00:00,Public transport,acct_2,2.0,BYN,tag_2,2025-09-25,Consumption,0
+232,2025-09-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_3,2025-09-25,Consumption,0
+225,2025-09-26 00:00:00,Taxi,acct_1,25.0,BYN,tag_1,2025-09-26,Consumption,0
+226,2025-09-26 00:00:00,Leisure,acct_1,232.0,BYN,tag_1,2025-09-26,Consumption,0
+227,2025-09-26 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-09-26,Consumption,0
+217,2025-09-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-27,Consumption,0
+218,2025-09-27 00:00:00,Food,acct_3,10.0,BYN,tag_1,2025-09-27,Consumption,0
+219,2025-09-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-27,Consumption,0
+220,2025-09-27 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-09-27,Consumption,0
+221,2025-09-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-27,Consumption,0
+222,2025-09-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-27,Consumption,0
+223,2025-09-27 00:00:00,Taxi,acct_3,24.0,BYN,tag_1,2025-09-27,Consumption,0
+224,2025-09-27 00:00:00,Food,acct_1,65.0,BYN,tag_1,2025-09-27,Consumption,0
+214,2025-09-28 00:00:00,Food,acct_3,9.0,BYN,tag_1,2025-09-28,Consumption,0
+215,2025-09-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-28,Consumption,0
+216,2025-09-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-28,Consumption,0
+206,2025-09-29 00:00:00,Food,acct_3,5.0,BYN,tag_1,2025-09-29,Consumption,0
+207,2025-09-29 00:00:00,Clothes,acct_1,88.0,BYN,tag_1,2025-09-29,Consumption,0
+208,2025-09-29 00:00:00,Bought for myself,acct_1,1129.0,BYN,tag_1,2025-09-29,Consumption,0
+209,2025-09-29 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-09-29,Consumption,0
+210,2025-09-29 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-29,Consumption,0
+211,2025-09-29 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-09-29,Consumption,0
+212,2025-09-29 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-09-29,Consumption,0
+213,2025-09-29 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-29,Consumption,0
+198,2025-09-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-30,Consumption,0
+199,2025-09-30 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-09-30,Consumption,0
+200,2025-09-30 00:00:00,University,acct_3,4.0,BYN,tag_1,2025-09-30,Consumption,0
+201,2025-09-30 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-09-30,Consumption,0
+202,2025-09-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-09-30,Consumption,0
+203,2025-09-30 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-09-30,Consumption,0
+204,2025-09-30 00:00:00,Public transport,acct_2,2.0,BYN,tag_3,2025-09-30,Consumption,0
+205,2025-09-30 00:00:00,Leisure,acct_1,31.0,BYN,tag_1,2025-09-30,Consumption,0
+190,2025-10-01 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-10-01,Consumption,0
+191,2025-10-01 00:00:00,Cafe,acct_1,14.0,BYN,tag_1,2025-10-01,Consumption,0
+192,2025-10-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-01,Consumption,0
+193,2025-10-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-01,Consumption,0
+194,2025-10-01 00:00:00,Cafe,acct_3,4.0,BYN,tag_1,2025-10-01,Consumption,0
+195,2025-10-01 00:00:00,Cafe,acct_3,5.0,BYN,tag_1,2025-10-01,Consumption,0
+196,2025-10-01 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-10-01,Consumption,0
+197,2025-10-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-01,Consumption,0
+186,2025-10-02 00:00:00,Taxi,acct_3,4.0,BYN,tag_1,2025-10-02,Consumption,0
+187,2025-10-02 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-02,Consumption,0
+188,2025-10-02 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-10-02,Consumption,0
+189,2025-10-02 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-02,Consumption,0
+185,2025-10-03 00:00:00,Cafe,acct_3,59.0,BYN,tag_1,2025-10-03,Consumption,0
+181,2025-10-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-04,Consumption,0
+182,2025-10-04 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-10-04,Consumption,0
+183,2025-10-04 00:00:00,Loan given,acct_1,52.0,BYN,tag_1,2025-10-04,Transfer / lending,0
+184,2025-10-04 00:00:00,Loan given,acct_1,86.0,BYN,tag_1,2025-10-04,Transfer / lending,0
+179,2025-10-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-05,Consumption,0
+180,2025-10-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-05,Consumption,0
+175,2025-10-06 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-06,Consumption,0
+176,2025-10-06 00:00:00,Gifts,acct_3,15.0,BYN,tag_1,2025-10-06,Consumption,0
+177,2025-10-06 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-10-06,Consumption,0
+178,2025-10-06 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-06,Consumption,0
+172,2025-10-07 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-10-07,Consumption,0
+173,2025-10-07 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-10-07,Consumption,0
+174,2025-10-07 00:00:00,Taxi,acct_1,14.0,BYN,tag_1,2025-10-07,Consumption,0
+170,2025-10-08 00:00:00,Food,acct_1,10.0,BYN,tag_1,2025-10-08,Consumption,0
+171,2025-10-08 00:00:00,Public transport,acct_3,1.0,BYN,tag_2,2025-10-08,Consumption,0
+167,2025-10-09 00:00:00,Taxi,acct_1,17.0,BYN,tag_1,2025-10-09,Consumption,0
+168,2025-10-09 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-10-09,Consumption,0
+169,2025-10-09 00:00:00,Public transport,acct_2,1.0,BYN,tag_2,2025-10-09,Consumption,0
+162,2025-10-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-10,Consumption,0
+163,2025-10-10 00:00:00,Food,acct_1,15.0,BYN,tag_1,2025-10-10,Consumption,0
+164,2025-10-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-10,Consumption,0
+165,2025-10-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-10,Consumption,0
+166,2025-10-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-10,Consumption,0
+161,2025-10-12 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-10-12,Consumption,0
+157,2025-10-13 00:00:00,Food,acct_3,15.0,BYN,tag_1,2025-10-13,Consumption,0
+158,2025-10-13 00:00:00,Cafe,acct_3,9.0,BYN,tag_1,2025-10-13,Consumption,0
+159,2025-10-13 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-10-13,Consumption,0
+160,2025-10-13 00:00:00,Leisure,acct_3,35.0,BYN,tag_1,2025-10-13,Consumption,0
+149,2025-10-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-14,Consumption,0
+150,2025-10-14 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-10-14,Consumption,0
+151,2025-10-14 00:00:00,Gifts,acct_1,27.0,BYN,tag_1,2025-10-14,Consumption,0
+152,2025-10-14 00:00:00,Food,acct_3,3.0,BYN,tag_1,2025-10-14,Consumption,0
+153,2025-10-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-14,Consumption,0
+154,2025-10-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-14,Consumption,0
+155,2025-10-14 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-14,Consumption,0
+156,2025-10-14 00:00:00,Taxi,acct_1,9.0,BYN,tag_1,2025-10-14,Consumption,0
+141,2025-10-15 00:00:00,Loan given,acct_1,854.0,BYN,tag_1,2025-10-15,Transfer / lending,0
+142,2025-10-15 00:00:00,Other,acct_1,11.0,BYN,tag_1,2025-10-15,Unclassified,0
+143,2025-10-15 00:00:00,Food,acct_3,0.0,BYN,tag_1,2025-10-15,Consumption,0
+144,2025-10-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-15,Consumption,0
+145,2025-10-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-15,Consumption,0
+146,2025-10-15 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-10-15,Consumption,0
+147,2025-10-15 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-10-15,Consumption,0
+148,2025-10-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-15,Consumption,0
+136,2025-10-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-16,Consumption,0
+137,2025-10-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-16,Consumption,0
+138,2025-10-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-16,Consumption,0
+139,2025-10-16 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-10-16,Consumption,0
+140,2025-10-16 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-16,Consumption,0
+135,2025-10-17 00:00:00,Health,acct_1,70.0,BYN,tag_1,2025-10-17,Consumption,0
+128,2025-10-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-18,Consumption,0
+129,2025-10-18 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-10-18,Consumption,0
+130,2025-10-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-18,Consumption,0
+131,2025-10-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-18,Consumption,0
+132,2025-10-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-18,Consumption,0
+133,2025-10-18 00:00:00,Leisure,acct_3,29.0,BYN,tag_1,2025-10-18,Consumption,0
+134,2025-10-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-18,Consumption,0
+125,2025-10-19 00:00:00,Gifts,acct_1,43.0,BYN,tag_1,2025-10-19,Consumption,0
+126,2025-10-19 00:00:00,Food,acct_1,18.0,BYN,tag_1,2025-10-19,Consumption,0
+127,2025-10-19 00:00:00,Gifts,acct_3,15.0,BYN,tag_1,2025-10-19,Consumption,0
+121,2025-10-20 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-20,Consumption,0
+122,2025-10-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-20,Consumption,0
+123,2025-10-20 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-10-20,Consumption,0
+124,2025-10-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-20,Consumption,0
+116,2025-10-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-21,Consumption,0
+117,2025-10-21 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-21,Consumption,0
+118,2025-10-21 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-10-21,Consumption,0
+119,2025-10-21 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-10-21,Consumption,0
+120,2025-10-21 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-21,Consumption,0
+115,2025-10-23 00:00:00,Cafe,acct_1,17.0,BYN,tag_1,2025-10-23,Consumption,0
+113,2025-10-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-24,Consumption,0
+114,2025-10-24 00:00:00,Taxi,acct_1,10.0,BYN,tag_1,2025-10-24,Consumption,0
+110,2025-10-25 00:00:00,Food,acct_1,4.0,BYN,tag_1,2025-10-25,Consumption,0
+111,2025-10-25 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-10-25,Consumption,0
+112,2025-10-25 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-10-25,Consumption,0
+105,2025-10-26 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-10-26,Consumption,0
+106,2025-10-26 00:00:00,Health,acct_1,128.0,BYN,tag_1,2025-10-26,Consumption,0
+107,2025-10-26 00:00:00,Gifts,acct_1,44.0,BYN,tag_1,2025-10-26,Consumption,0
+108,2025-10-26 00:00:00,Public transport,acct_1,5.0,BYN,tag_1,2025-10-26,Consumption,0
+109,2025-10-26 00:00:00,Food,acct_1,6.0,BYN,tag_1,2025-10-26,Consumption,0
+98,2025-10-28 00:00:00,Public transport,acct_3,1.0,BYN,tag_1,2025-10-28,Consumption,0
+99,2025-10-28 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-10-28,Consumption,0
+100,2025-10-28 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-28,Consumption,0
+101,2025-10-28 00:00:00,Bought for myself,acct_1,64.0,BYN,tag_1,2025-10-28,Consumption,0
+102,2025-10-28 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-10-28,Consumption,0
+103,2025-10-28 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-28,Consumption,0
+104,2025-10-28 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-10-28,Consumption,0
+89,2025-10-29 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-29,Consumption,0
+90,2025-10-29 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-29,Consumption,0
+91,2025-10-29 00:00:00,Leisure,acct_1,20.0,BYN,tag_1,2025-10-29,Consumption,0
+92,2025-10-29 00:00:00,Leisure,acct_1,17.0,BYN,tag_1,2025-10-29,Consumption,0
+93,2025-10-29 00:00:00,Food,acct_3,1.0,BYN,tag_1,2025-10-29,Consumption,0
+94,2025-10-29 00:00:00,Food,acct_1,22.0,BYN,tag_1,2025-10-29,Consumption,0
+95,2025-10-29 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-10-29,Consumption,0
+96,2025-10-29 00:00:00,Cafe,acct_3,1.0,BYN,tag_1,2025-10-29,Consumption,0
+97,2025-10-29 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-10-29,Consumption,0
+86,2025-10-30 00:00:00,Health,acct_3,1.0,BYN,tag_1,2025-10-30,Consumption,0
+87,2025-10-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-30,Consumption,0
+88,2025-10-30 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-30,Consumption,0
+83,2025-10-31 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-31,Consumption,0
+84,2025-10-31 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-10-31,Consumption,0
+85,2025-10-31 00:00:00,Gifts,acct_3,30.0,BYN,tag_1,2025-10-31,Consumption,0
+81,2025-11-01 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-01,Consumption,0
+82,2025-11-01 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-11-01,Consumption,0
+75,2025-11-03 00:00:00,Leisure,acct_3,38.0,BYN,tag_1,2025-11-03,Consumption,0
+76,2025-11-03 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-11-03,Consumption,0
+77,2025-11-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-03,Consumption,0
+78,2025-11-03 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-11-03,Consumption,0
+79,2025-11-03 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-11-03,Consumption,0
+80,2025-11-03 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-03,Consumption,0
+70,2025-11-04 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-11-04,Consumption,0
+71,2025-11-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-04,Consumption,0
+72,2025-11-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-04,Consumption,0
+73,2025-11-04 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-04,Consumption,0
+74,2025-11-04 00:00:00,Food,acct_3,2.0,BYN,tag_1,2025-11-04,Consumption,0
+66,2025-11-05 00:00:00,Clothes,acct_1,299.0,BYN,tag_1,2025-11-05,Consumption,0
+67,2025-11-05 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-11-05,Consumption,0
+68,2025-11-05 00:00:00,Cafe,acct_1,12.0,BYN,tag_1,2025-11-05,Consumption,0
+69,2025-11-05 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-05,Consumption,0
+65,2025-11-06 00:00:00,Cafe,acct_1,31.0,BYN,tag_1,2025-11-06,Consumption,0
+63,2025-11-07 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-11-07,Consumption,0
+64,2025-11-07 00:00:00,Leisure,acct_1,35.0,BYN,tag_1,2025-11-07,Consumption,0
+59,2025-11-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-10,Consumption,0
+60,2025-11-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-10,Consumption,0
+61,2025-11-10 00:00:00,Cafe,acct_1,6.0,BYN,tag_1,2025-11-10,Consumption,0
+62,2025-11-10 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-10,Consumption,0
+56,2025-11-11 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-11,Consumption,0
+57,2025-11-11 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-11-11,Consumption,0
+58,2025-11-11 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-11,Consumption,0
+54,2025-11-12 00:00:00,Cafe,acct_1,10.0,BYN,tag_1,2025-11-12,Consumption,0
+55,2025-11-12 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-12,Consumption,0
+46,2025-11-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-13,Consumption,0
+47,2025-11-13 00:00:00,Loan given,acct_1,23.0,BYN,tag_1,2025-11-13,Transfer / lending,0
+48,2025-11-13 00:00:00,Cafe,acct_1,4.0,BYN,tag_1,2025-11-13,Consumption,0
+49,2025-11-13 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-11-13,Consumption,0
+50,2025-11-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-13,Consumption,0
+51,2025-11-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-13,Consumption,0
+52,2025-11-13 00:00:00,Health,acct_1,36.0,BYN,tag_1,2025-11-13,Consumption,0
+53,2025-11-13 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-13,Consumption,0
+41,2025-11-15 00:00:00,Food,acct_3,3.0,BYN,tag_1,2025-11-15,Consumption,0
+42,2025-11-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-15,Consumption,0
+43,2025-11-15 00:00:00,Food,acct_3,3.0,BYN,tag_1,2025-11-15,Consumption,0
+44,2025-11-15 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-11-15,Consumption,0
+45,2025-11-15 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-15,Consumption,0
+40,2025-11-16 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-11-16,Consumption,0
+36,2025-11-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-17,Consumption,0
+37,2025-11-17 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-11-17,Consumption,0
+38,2025-11-17 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-11-17,Consumption,0
+39,2025-11-17 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-17,Consumption,0
+29,2025-11-18 00:00:00,Gifts,acct_1,79.0,BYN,tag_1,2025-11-18,Consumption,0
+30,2025-11-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-18,Consumption,0
+31,2025-11-18 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-11-18,Consumption,0
+32,2025-11-18 00:00:00,Cafe,acct_1,5.0,BYN,tag_1,2025-11-18,Consumption,0
+33,2025-11-18 00:00:00,Taxi,acct_1,9.0,BYN,tag_1,2025-11-18,Consumption,0
+34,2025-11-18 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-18,Consumption,0
+35,2025-11-18 00:00:00,Cafe,acct_3,3.0,BYN,tag_1,2025-11-18,Consumption,0
+28,2025-11-19 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-19,Consumption,0
+23,2025-11-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-20,Consumption,0
+24,2025-11-20 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-11-20,Consumption,0
+25,2025-11-20 00:00:00,Cafe,acct_1,9.0,BYN,tag_1,2025-11-20,Consumption,0
+26,2025-11-20 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-20,Consumption,0
+27,2025-11-20 00:00:00,Cafe,acct_3,8.0,BYN,tag_1,2025-11-20,Consumption,0
+19,2025-11-21 00:00:00,Public transport,acct_2,2.0,BYN,tag_1,2025-11-21,Consumption,0
+20,2025-11-21 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-11-21,Consumption,0
+21,2025-11-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-21,Consumption,0
+22,2025-11-21 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-21,Consumption,0
+18,2025-11-22 00:00:00,Food,acct_1,11.0,BYN,tag_1,2025-11-22,Consumption,0
+12,2025-11-24 00:00:00,Food,acct_1,9.0,BYN,tag_1,2025-11-24,Consumption,0
+13,2025-11-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-24,Consumption,0
+14,2025-11-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-24,Consumption,0
+15,2025-11-24 00:00:00,Cafe,acct_3,4.0,BYN,tag_1,2025-11-24,Consumption,0
+16,2025-11-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-24,Consumption,0
+17,2025-11-24 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-24,Consumption,0
+8,2025-11-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-25,Consumption,0
+9,2025-11-25 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-25,Consumption,0
+10,2025-11-25 00:00:00,Cafe,acct_1,11.0,BYN,tag_1,2025-11-25,Consumption,0
+11,2025-11-25 00:00:00,Taxi,acct_1,18.0,BYN,tag_1,2025-11-25,Consumption,0
+6,2025-11-26 00:00:00,Cafe,acct_3,2.0,BYN,tag_1,2025-11-26,Consumption,0
+7,2025-11-26 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-26,Consumption,0
+3,2025-11-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-27,Consumption,0
+4,2025-11-27 00:00:00,Cafe,acct_1,10.0,BYN,tag_1,2025-11-27,Consumption,0
+5,2025-11-27 00:00:00,Public transport,acct_2,1.0,BYN,tag_1,2025-11-27,Consumption,0
+2,2025-11-29 00:00:00,Food,acct_1,5.0,BYN,tag_1,2025-11-29,Consumption,0
+1,2025-11-30 00:00:00,Health,acct_1,114.0,BYN,tag_1,2025-11-30,Consumption,0

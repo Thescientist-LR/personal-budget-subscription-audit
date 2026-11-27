@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- Project 4 - Personal Budget & Subscription Audit : Tableau data source.
+     938 transactions flattened with their month and category attributes.
+     If Tableau asks where the file is, point it at this same folder:
+     bi/tableau_transactions.csv -->
+<datasource formatted-name='tableau_transactions' inline='true' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <connection class='textscan' directory='.' filename='tableau_transactions.csv' password='' server='' />
+  <column datatype='integer' name='Transaction ID' role='dimension' type='ordinal' />
+  <column datatype='date' name='Date' role='dimension' type='ordinal' />
+  <column datatype='string' name='Month' role='dimension' type='nominal' />
+  <column datatype='date' name='Month Start' role='dimension' type='ordinal' />
+  <column datatype='string' name='Month Short' role='dimension' type='nominal' />
+  <column datatype='integer' name='Month Sort' role='dimension' type='ordinal' />
+  <column datatype='string' name='Month Name' role='dimension' type='nominal' />
+  <column datatype='string' name='Year' role='dimension' type='nominal' />
+  <column datatype='string' name='Category' role='dimension' type='nominal' />
+  <column datatype='string' name='Spend Class' role='dimension' type='nominal' />
+  <column datatype='string' name='Spend Class Meaning' role='dimension' type='nominal' />
+  <column datatype='string' name='Account' role='dimension' type='nominal' />
+  <column datatype='real' name='Amount BYN' role='measure' type='quantitative' />
+  <column datatype='string' name='Currency' role='dimension' type='nominal' />
+  <column datatype='string' name='Tag' role='dimension' type='nominal' />
+  <column datatype='integer' name='Is Loan' role='dimension' type='ordinal' />
+  <column datatype='integer' name='Is Other' role='dimension' type='ordinal' />
+  <aliases enabled='yes' />
+  <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+</datasource>

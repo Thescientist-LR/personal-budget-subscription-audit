@@ -63,13 +63,6 @@ Run in order; each file builds the view the next one needs.
 
 **Data** — `Expenses_clean.csv` (938 rows, raw), `Income_clean.csv` (349 rows, raw)
 
-**BI tables** (pre-aggregated, ready to load)
-- `fact_transactions_classified.csv` — 938 rows, one transaction with its spend class
-- `monthly_cashflow.csv` — 11 rows, three classes by month
-- `monthly_vs_typical_full.csv` — 132 rows, the complete grid
-- `monthly_change.csv` — 11 rows, `LAG()` equivalents
-- `recurring_candidates.csv` — 12 rows, presence + medians + flag
-- `income_debt_returns.csv` — 12 rows, the 2,759 BYN that offsets lending
 
 **Tableau**
 - `Project4_Budget_Audit.tds` — data source over the flattened extract, all 17 fields typed
@@ -84,7 +77,7 @@ Run in order; each file builds the view the next one needs.
 
 ```bash
 pip install pandas
-python build_exports.py     # rebuilds the BI tables and prints every total
+python build_exports.py  
 python build_sql.py         # re-runs all eight SQL files against the raw CSVs
 python build_dashboard.py   # regenerates project4-dashboard.html
 ```

@@ -71,7 +71,7 @@ Run in order; each file builds the view the next one needs.
 - `EXPECTED-VALUES.md` — what every chart must show, recomputed independently
 - `Personal Budget & Subscription Audit — Jan-Nov 2025.twbx` — the packaged workbook
 
-**Star schema** — `fact_transactions.csv`, `dim_month.csv`, `dim_category.csv`, `dim_spend_class.csv`
+**Star schema** — dim_month.csv, dim_category.csv, dim_spend_class.csv (the fact table and the summary tables are rebuilt by build_exports.py)
 
 **Rebuild scripts** — `build_exports.py`, `build_sql.py`, `build_dashboard.py`. They run from the repository root as-is and print their own checks:
 

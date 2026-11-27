@@ -1,12 +1,14 @@
 # Personal Budget & Subscription Audit
 
+![The published Tableau dashboard](tableau-dashboard.png)
+
 **Where is a monthly budget leaking, and which recurring charges can be cut without losing anything of value?**
 
 A SQL-first analysis of 938 anonymised transactions (Jan–Nov 2025, BYN), built to answer that question honestly — including the part where the data refuses to answer it.
 
 | | |
 |---|---|
-| **Notebook** | [Personal_Budget_Subscription_Audit.ipynb](https://colab.research.google.com/drive/1fcUWYuge9MG2QLVsrAi_jBDsItZoy-bC) — 30 cells, 10 SQL/Python analysis cells |
+| **Notebook** | [Personal_Budget_Subscription_Audit.ipynb](https://colab.research.google.com/drive/1fcUWYuge9MG2QLVsrAi_jBDsItZoy-bC) — 30 cells, 43 saved outputs |
 | **Dashboard (Tableau Public)** | [Personal Budget & Subscription Audit — Jan-Nov 2025](https://public.tableau.com/app/profile/tioluwani.olubowale/viz/PersonalBudgetSubscriptionAuditJan-Nov2025/PersonalBudgetSubscriptionAuditJanNov2025) |
 | **Dashboard (single HTML file)** | `project4-dashboard.html` — inline SVG, no CDN, works offline |
 | **Data** | *Financial Transactions Dataset (Expenses & Income)*, CC0, one anonymised app export |
@@ -37,43 +39,55 @@ It is answerable with SQL alone, it ends in a decision rather than a chart, and 
 | Recurring candidates | 7 of 12 (present ≥9 of 11 months) | presence rule, no amount-equality test |
 | Regular-month cost | **661.09 BYN** | sum of the seven typical months — 77.8% of 850.18 |
 
-## Method
+## Method — the eight SQL steps
 
-| Step | What it does | Artefact |
-|---|---|---|
-| 1 | Load the raw CSV, invent no cleaning | `sql/00_load.sql` |
-| 2 | Classify every row — nothing deleted | `sql/01_classification.sql` |
-| 3 | Typical month per category, month vs typical | `sql/02_typical_vs_actual.sql` |
-| 4 | Complete the grid so quiet months are zeros | `sql/03_full_grid.sql` |
-| 5 | Month-over-month change: trend or spike? | `sql/04_month_change.sql` |
-| 6 | Recurring candidates by presence, with medians | `sql/05_recurring_candidates.sql` |
-| 7 | Cash-flow view: all three classes by month | `sql/06_cashflow_by_class.sql` |
+Run in order; each file builds the view the next one needs.
 
-Every view is rebuilt independently in `build_exports.py` and matched against the notebook, so the dashboard, the BI model and the notebook cannot drift apart.
+| File | What it does |
+|---|---|
+| `00_load.sql` | the `expenses` table: 938 rows, 8 columns, nothing cleaned |
+| `01_classification.sql` | `expenses_classified` — Consumption / Transfer-lending / Unclassified, no row deleted |
+| `02_typical_vs_actual.sql` | typical month per category (`total ÷ 11`), month vs typical, Y/N flag |
+| `03_full_grid.sql` | the 132-row month × category grid, absent pairs as real zeros |
+| `04_month_change.sql` | `LAG()` month-over-month: change, % change, higher-than-previous |
+| `05_recurring_candidates.sql` | presence rule (`months_present ≥ 9`) + hand-rolled medians, because SQLite has none |
+| `06_cashflow_by_class.sql` | conditional aggregation: all three classes by month |
+| `07_answer_queries.sql` | the five queries the conclusion rests on |
 
-## Repository layout
+## Files
 
-```
-README.md
-Personal_Budget_Subscription_Audit.ipynb   the analysis, cell by cell
-project4-dashboard.html                     single-file dashboard (inline SVG)
-sql/                                        reproducible SQLite steps 00 → 07
-exports/                                    BI-ready tables (fact + summaries)
-bi/                                         Tableau data source + build sheets
-build_exports.py · build_dashboard.py · build_sql.py
-data/Expenses_clean.csv · data/Income_clean.csv   raw source, unchanged
-```
+**Analysis**
+- `Personal_Budget_Subscription_Audit.ipynb` — the notebook, cells 1–10 plus conclusion, outputs included
+- `project4-dashboard.html` — the offline dashboard (5 inline SVG charts, no external requests)
+- `tableau-dashboard.png` — screenshot of the published Tableau dashboard (the image at the top)
 
-## Reproducing it
+**Data** — `Expenses_clean.csv` (938 rows, raw), `Income_clean.csv` (349 rows, raw)
+
+**BI tables** (pre-aggregated, ready to load)
+- `fact_transactions_classified.csv` — 938 rows, one transaction with its spend class
+- `monthly_cashflow.csv` — 11 rows, three classes by month
+- `monthly_vs_typical_full.csv` — 132 rows, the complete grid
+- `monthly_change.csv` — 11 rows, `LAG()` equivalents
+- `recurring_candidates.csv` — 12 rows, presence + medians + flag
+- `income_debt_returns.csv` — 12 rows, the 2,759 BYN that offsets lending
+
+**Tableau**
+- `Project4_Budget_Audit.tds` — data source over the flattened extract, all 17 fields typed
+- `tableau_transactions.csv` — 938 × 17, the star schema flattened for Tableau
+- `TABLEAU-BUILD.md` — 10 calculated fields, 5 worksheets, dashboard layout, publishing steps
+- `EXPECTED-VALUES.md` — what every chart must show, recomputed independently
+- `Personal Budget & Subscription Audit — Jan-Nov 2025.twbx` — the packaged workbook
+
+**Star schema** — `fact_transactions.csv`, `dim_month.csv`, `dim_category.csv`, `dim_spend_class.csv`
+
+**Rebuild scripts** — `build_exports.py`, `build_sql.py`, `build_dashboard.py`. They run from the repository root as-is and print their own checks:
 
 ```bash
 pip install pandas
-python build_exports.py     # rebuilds exports/ from the raw CSVs and prints every check
-python build_sql.py         # writes sql/ and proves each file runs, printing the key totals
+python build_exports.py     # rebuilds the BI tables and prints every total
+python build_sql.py         # re-runs all eight SQL files against the raw CSVs
 python build_dashboard.py   # regenerates project4-dashboard.html
 ```
-
-Or open the notebook in Colab and run **Cells 1–10** top to bottom; it prompts for `Expenses_clean.csv` if the file isn't beside it.
 
 ## What this analysis cannot say
 
@@ -85,4 +99,4 @@ Or open the notebook in Colab and run **Cells 1–10** top to bottom; it prompts
 
 ## Licence
 
-Data: CC0 (public). Code and write-up: MIT.
+Data: CC0 (public). Code and write-up: MIT — see `LICENSE`.

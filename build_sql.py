@@ -5,9 +5,9 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent   # repo root
-SQL = ROOT / "sql"
-SQL.mkdir(exist_ok=True)
+ROOT = Path(__file__).resolve().parent        # works flat or in folders
+SQL = ROOT / "sql" if (ROOT / "sql").is_dir() else ROOT
+DATA = ROOT / "data" if (ROOT / "data").is_dir() else ROOT
 
 FILES = {}
 
@@ -305,7 +305,7 @@ for name, body in FILES.items():
     (SQL / name).write_text(textwrap.dedent(body), encoding="utf-8")
 
 # ---- prove every file runs and returns the notebook's numbers
-df = pd.read_csv(ROOT / "data" / "Expenses_clean.csv")
+df = pd.read_csv(DATA / "Expenses_clean.csv")
 df["txn_date"] = pd.to_datetime(df["date_time"], format="%Y-%m-%d %H:%M:%S").dt.strftime("%Y-%m-%d")
 df.insert(0, "txn_id", range(1, len(df) + 1))
 conn = sqlite3.connect(":memory:")

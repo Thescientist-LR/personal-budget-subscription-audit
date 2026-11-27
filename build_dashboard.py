@@ -6,8 +6,8 @@ offline, inside a sandboxed preview, and as a GitHub Pages file.
 import csv
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent   # repo root, so exports/ resolves
-OUT = ROOT / "exports"
+ROOT = Path(__file__).resolve().parent        # works flat or in folders
+OUT = ROOT / "exports" if (ROOT / "exports").is_dir() else ROOT
 SITE = ROOT                   # repo root: the dashboard sits beside README.md
 
 BG, PANEL, PANEL2 = "#0c0f0d", "#141a16", "#1a221c"

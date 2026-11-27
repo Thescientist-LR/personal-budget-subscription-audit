@@ -8,12 +8,12 @@ import sqlite3
 from pathlib import Path
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent   # repo root
-OUT = ROOT / "exports"
-OUT.mkdir(exist_ok=True)
+ROOT = Path(__file__).resolve().parent        # works flat or in folders
+OUT = ROOT / "exports" if (ROOT / "exports").is_dir() else ROOT
+DATA = ROOT / "data" if (ROOT / "data").is_dir() else ROOT
 
-expenses = pd.read_csv(ROOT / "data" / "Expenses_clean.csv")
-income = pd.read_csv(ROOT / "data" / "Income_clean.csv")
+expenses = pd.read_csv(DATA / "Expenses_clean.csv")
+income = pd.read_csv(DATA / "Income_clean.csv")
 
 df = expenses.copy()
 df["txn_date"] = pd.to_datetime(df["date_time"], format="%Y-%m-%d %H:%M:%S").dt.strftime("%Y-%m-%d")
